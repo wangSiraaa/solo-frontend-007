@@ -1,0 +1,20 @@
+{
+  "name": "river-inspection-console",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "河道巡检台：本机可演示的河段水位接收、复核与剖面分析",
+  "scripts": {
+    "start": "node src/server.js",
+    "start:prod": "node src/server.js --prod",
+    "demo": "node src/server.js --prod --auto",
+    "build": "node scripts/build.js",
+    "test": "npm run build && playwright test",
+    "test:report": "npm run build && playwright test --reporter=list"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.49.1",
+    "esbuild": "^0.24.0",
+    "playwright": "^1.49.1"
+  }
+}
